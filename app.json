@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Mineração Ypiranga",
+    "slug": "mineracao-ypiranga",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#080B0D"
+    },
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mineracao.ypiranga"
+    },
+
+    "android": {
+      "package": "com.mineracao.ypiranga"
+    },
+
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
